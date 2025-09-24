@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faculty Interface - AI Timetable</title>
+  <link rel="stylesheet" href="faculty.css">
+</head>
+<body>
+
+  <!-- Faculty Dashboard -->
+  <div class="card">
+    <h2>Faculty Dashboard</h2>
+    <p>Welcome, <span id="faculty-name">Faculty</span></p>
+
+    <h3>Enter Availability</h3>
+    <label for="day">Day</label>
+    <select id="day">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+    </select>
+
+    <label for="time">Available Time Slot</label>
+    <select id="time">
+      <option value="9-11 AM">9-11 AM</option>
+      <option value="11-1 PM">11-1 PM</option>
+      <option value="2-4 PM">2-4 PM</option>
+      <option value="4-6 PM">4-6 PM</option>
+    </select>
+
+    <label for="subject">Preferred Subject</label>
+    <input id="subject" placeholder="Enter subject (e.g. AI, DBMS)" />
+
+    <button id="btn-save">Save Availability</button>
+    <div id="msg" class="msg" style="display:none"></div>
+
+    <h3>Your Submitted Slots</h3>
+    <ul id="faculty-slots"></ul>
+  </div>
+
+  <script src="faculty.js"></script>
+</body>
+</html>

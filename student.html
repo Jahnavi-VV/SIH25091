@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard - AI Timetable</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Student Dashboard</h2>
+    <p>Welcome, <span id="student-name">Student</span></p>
+
+    <h3>Select Your Courses</h3>
+
+    <label for="major">Major</label>
+    <select id="major">
+      <option>AI</option>
+      <option>ML</option>
+      <option>DS</option>
+    </select>
+
+    <label for="minor">Minor</label>
+    <select id="minor">
+      <option>AI</option>
+      <option>ML</option>
+      <option>DS</option>
+    </select>
+
+    <label for="skill">Skill Course</label>
+    <select id="skill">
+      <option>Robotics</option>
+      <option>Coding</option>
+      <option>Data Analytics</option>
+    </select>
+
+    <label for="value">Value Added</label>
+    <select id="value">
+      <option>Yoga</option>
+      <option>Public Speaking</option>
+      <option>Soft Skills</option>
+    </select>
+
+    <button id="btn-save">Save Courses</button>
+    <div id="msg" class="msg" style="display:none"></div>
+
+    <h3>Your Timetable</h3>
+    <table id="timetable" border="1" style="width:100%; text-align:center;">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Faculty</th>
+          <th>Time</th>
+          <th>Room</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <button id="btn-export">Export to Excel</button>
+  </div>
+
+  <script src="student.js"></script>
+</body>
+</html>

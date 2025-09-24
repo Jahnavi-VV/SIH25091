@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Dashboard - AI Timetable</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Admin Dashboard</h2>
+    <p>Welcome, <span id="admin-name">Admin</span></p>
+
+    <h3>Student Course Requests</h3>
+    <ul id="student-list"></ul>
+
+    <h3>Faculty Availability Requests</h3>
+    <ul id="faculty-list"></ul>
+
+    <button id="btn-generate">Generate Timetable</button>
+
+    <h3>Final Timetable</h3>
+    <table id="timetable" border="1" style="width:100%; text-align:center;">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Faculty</th>
+          <th>Time</th>
+          <th>Room</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
